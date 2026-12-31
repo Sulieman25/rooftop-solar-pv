@@ -1,0 +1,5 @@
+Model,Split,GSD (m/px),Tiles,IoU,Dice / F1,Precision,Recall,IoU (<1.7m² filt),Dice (<1.7m² filt),Empty Tiles,False Alarm Rate,False Alarm Rate (filt)
+DeepLabV3+ (D2),Google_Test,0.1,3884,0.823,0.9029,0.9291,0.8781,0.8231,0.903,1949,0.0113,0.0087
+DeepLabV3+ (D2),IGN_Test,0.2,2593,0.2136,0.3521,0.7522,0.2298,0.2129,0.3511,1354,0.051,0.0458
+SegFormer (S2),Google_Test,0.1,3884,0.8484,0.918,0.9414,0.8958,0.8485,0.918,1949,0.0087,0.0082
+SegFormer (S2),IGN_Test,0.2,2593,0.2943,0.4548,0.7769,0.3215,0.2942,0.4546,1354,0.0569,0.0517

@@ -1,0 +1,2 @@
+epoch,train_loss,val_loss,train_iou,val_iou,val_dice,val_precision,val_recall,lr,epoch_sec,total_sec
+1,0.96136,0.60253,0.1351,0.61145,0.75888,0.67799,0.86168,6.00e-05,200.09,200.09

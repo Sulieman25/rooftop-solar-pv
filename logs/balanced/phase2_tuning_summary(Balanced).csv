@@ -1,0 +1,7 @@
+Run,Best Epoch,Best Val IoU,Val Dice,Precision,Recall,Total Min
+"DeepLabV3+ D1 (AdamW 1e-3, Const)",24,0.806,0.8926,0.8796,0.906,162.8
+"DeepLabV3+ D2 (AdamW 3e-4, Cos)",24,0.8522,0.9202,0.9129,0.9276,184.2
+"DeepLabV3+ D3 (SGD 1e-2, Cos, BS32)",22,0.8475,0.9175,0.9026,0.9329,133.9
+"SegFormer S1 (AdamW 1e-4, Const)",25,0.8675,0.9291,0.9216,0.9366,238.5
+"SegFormer S2 (AdamW 6e-5, Cos)",20,0.8728,0.932,0.9273,0.9368,158.0
+"SegFormer S3 (AdamW 2e-4, Cos, BS32)",24,0.8742,0.9329,0.9339,0.9319,166.8

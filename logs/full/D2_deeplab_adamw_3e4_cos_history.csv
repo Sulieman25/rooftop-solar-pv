@@ -1,0 +1,1 @@
+epoch,train_loss,val_loss,train_iou,val_iou,val_dice,val_precision,val_recall,lr,epoch_sec,total_sec

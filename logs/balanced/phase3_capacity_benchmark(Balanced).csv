@@ -1,0 +1,7 @@
+Model,Reference,N,MAE,RMSE,Bias,R2,MAPE_%
+DeepLabV3+ (D2),"Mask GT Area (m²), positive tiles",1935,2.806,26.441,-0.474,0.655,8.749
+DeepLabV3+ (D2),BDPV Surface (m²),3832,27.495,159.07,-24.786,0.001,61.096
+DeepLabV3+ (D2),BDPV Capacity (kWp),3832,3.443,11.947,-2.027,0.017,74.176
+SegFormer (S3),"Mask GT Area (m²), positive tiles",1935,1.839,7.454,0.134,0.973,7.273
+SegFormer (S3),BDPV Surface (m²),3832,27.15,156.773,-24.423,0.029,61.061
+SegFormer (S3),BDPV Capacity (kWp),3832,3.377,11.361,-1.958,0.111,73.73
